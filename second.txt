@@ -1,1 +1,2 @@
 git second file is inserted 
+adding 2nd line
